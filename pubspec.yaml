@@ -1,0 +1,108 @@
+name: expense_tracker
+description: "Smart Expense Tracker - AI Financial Assistant"
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.10.7
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  flutter_localizations:
+    sdk: flutter
+
+  # UI
+  cupertino_icons:
+
+  # State Management
+  provider: 
+
+  # Notifications
+  flutter_local_notifications: 
+  timezone: 
+  android_alarm_manager_plus:
+  workmanager:
+ 
+  #  Voice Recognition
+  speech_to_text: 
+  flutter_tts: 
+
+  # Camera
+  camera: 
+
+  # Image Processing
+  image: 
+  image_picker: 
+  photo_view: 
+
+  # PDF
+  pdf: 
+  printing: 
+  path_provider:
+  share_plus: 
+
+  # Networking
+  dio: 
+
+  # Local Storage
+  shared_preferences: 
+
+  # Charts
+  fl_chart: 
+
+  # Forms
+  flutter_form_builder: 
+  form_builder_validators: 
+
+  # SVG
+  flutter_svg: ^2.0.10
+
+  # UI Effects
+  shimmer: 
+
+  # OCR
+  google_ml_kit: 
+
+  # Fonts
+  google_fonts: 
+
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  flutter_lints: 
+
+
+flutter:
+  uses-material-design: true
+
+
+  assets:
+    - assets/images/
+    - assets/icons/
+    - assets/fonts/
+
+
+  fonts:
+
+    - family: Cairo
+      fonts:
+        - asset: assets/fonts/Cairo-Regular.ttf
+          weight: 400
+        - asset: assets/fonts/Cairo-Bold.ttf
+          weight: 700
+        - asset: assets/fonts/Cairo-Light.ttf
+          weight: 300
+
+
+    - family: Poppins
+      fonts:
+        - asset: assets/fonts/Poppins-Regular.ttf
+          weight: 400
+        - asset: assets/fonts/Poppins-Bold.ttf
+          weight: 700
+        - asset: assets/fonts/Poppins-Light.ttf
+          weight: 300
